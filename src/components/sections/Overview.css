@@ -14,35 +14,43 @@
   grid-area: hero;
   position: relative;
   overflow: hidden;
-  padding: var(--sp-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-5);
+  padding: var(--sp-5) var(--sp-6);
   background:
-    radial-gradient(circle at 88% 30%, rgba(15, 61, 36, 0.5), transparent 55%),
+    radial-gradient(circle at 88% 30%, rgba(15, 61, 36, 0.45), transparent 55%),
     linear-gradient(120deg, rgba(13, 20, 16, 0.95), rgba(8, 12, 10, 0.7));
   border: 1px solid var(--c-line-bright);
   border-radius: var(--r-md);
 }
+.ov__hero-text {
+  min-width: 0;
+  flex: 1;
+}
 .ov__title {
   font-size: var(--text-hero);
+  line-height: 1.04;
   letter-spacing: 0.02em;
   margin: var(--sp-2) 0;
+  padding-bottom: 0.06em;
   color: var(--c-text);
   animation: flicker 6s infinite;
+  overflow-wrap: break-word;
 }
 .ov__title-accent {
   color: var(--c-phos);
   text-shadow: var(--glow-phos);
 }
 .ov__sub {
-  max-width: 62ch;
+  max-width: 56ch;
   font-size: var(--text-sm);
   line-height: 1.6;
   color: var(--c-text-dim);
 }
 .ov__hero-radar {
-  position: absolute;
-  top: 50%;
-  right: var(--sp-6);
-  transform: translateY(-50%);
+  flex-shrink: 0;
   opacity: 0.85;
 }
 

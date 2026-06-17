@@ -39,7 +39,7 @@
   --text-base: 0.95rem;
   --text-lg: 1.2rem;
   --text-xl: clamp(1.5rem, 1rem + 2vw, 2.4rem);
-  --text-hero: clamp(2.4rem, 1rem + 5.5vw, 5.5rem);
+  --text-hero: clamp(2.2rem, 1rem + 4.2vw, 4.6rem);
 
   /* Spacing */
   --sp-1: 0.25rem;

@@ -1,4 +1,5 @@
 import './CommandBar.css'
+import logo from '../../assets/logo.png'
 import { EXERCISE } from '../../data/exercise'
 import { useClock, toDTG } from '../../hooks/useClock'
 
@@ -12,9 +13,7 @@ export function CommandBar({ onReset, onExport }: CommandBarProps) {
   const now = useClock()
   return (
     <header className="cmdbar">
-      <div className="cmdbar__crest" aria-hidden>
-        <span className="cmdbar__crest-mark">11</span>
-      </div>
+      <img className="cmdbar__crest" src={logo} alt="11 Signal Battalion crest" width={42} height={42} />
 
       <div className="cmdbar__id">
         <div className="cmdbar__title-row">
@@ -37,10 +36,16 @@ export function CommandBar({ onReset, onExport }: CommandBarProps) {
       </div>
 
       <div className="cmdbar__actions">
-        <button className="cmdbar__btn" onClick={onExport} title="Export current state as JSON">
+        <button
+          type="button"
+          className="cmdbar__btn"
+          onClick={onExport}
+          title="Export current state as JSON"
+        >
           ⤓ Export
         </button>
         <button
+          type="button"
           className="cmdbar__btn cmdbar__btn--warn"
           onClick={onReset}
           title="Reset all figures to defaults"

@@ -26,17 +26,19 @@ export function Overview({
   return (
     <div className="ov">
       <section className="ov__hero">
-        <span className="kicker">Communication Exercise · {EXERCISE.dtgWindow}</span>
-        <h2 className="ov__title">
-          EX NOBO <span className="ov__title-accent">SHONGJOG</span>
-        </h2>
-        <p className="ov__sub">
-          {EXERCISE.unit} ({EXERCISE.role}) — establishing and depicting the battalion
-          communication network across {AXIS_DETAILS.length} Radio Relay long-link axes, hybrid
-          terminals, and the NTTN optical-fiber backbone.
-        </p>
-        <div className="ov__hero-radar">
-          <RadarSweep size={200} />
+        <div className="ov__hero-text">
+          <span className="kicker">Communication Exercise · {EXERCISE.dtgWindow}</span>
+          <h2 className="ov__title">
+            EX NOBO <span className="ov__title-accent">SHONGJOG</span>
+          </h2>
+          <p className="ov__sub">
+            {EXERCISE.unit} ({EXERCISE.role}) — establishing and depicting the battalion
+            communication network across {AXIS_DETAILS.length} Radio Relay long-link axes, hybrid
+            terminals, and the NTTN optical-fiber backbone.
+          </p>
+        </div>
+        <div className="ov__hero-radar" aria-hidden>
+          <RadarSweep size={188} />
         </div>
       </section>
 
@@ -70,7 +72,12 @@ export function Overview({
 
       <div className="ov__scope">
         {SCOPE.map((s) => (
-          <button key={s.id} className="scope" onClick={() => onNavigate(s.id as SectionId)}>
+          <button
+            type="button"
+            key={s.id}
+            className="scope"
+            onClick={() => onNavigate(s.id as SectionId)}
+          >
             <span className="scope__index">{s.index}</span>
             <span className="scope__title">{s.title}</span>
             <span className="scope__blurb">{s.blurb}</span>
