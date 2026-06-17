@@ -1,0 +1,38 @@
+.cell {
+  width: 100%;
+  min-width: 56px;
+  padding: 6px 8px;
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-align: right;
+  color: var(--c-text);
+  background: rgba(5, 8, 10, 0.6);
+  border: 1px solid transparent;
+  border-radius: var(--r-sm);
+  transition: border-color var(--dur-fast) var(--ease),
+    background var(--dur-fast) var(--ease);
+}
+
+.cell:hover {
+  border-color: var(--c-line-bright);
+  background: rgba(5, 8, 10, 0.9);
+}
+
+.cell:focus {
+  outline: none;
+  border-color: var(--c-phos);
+  background: rgba(15, 61, 36, 0.4);
+  box-shadow: var(--glow-phos);
+}
+
+/* Hide native spinners for a cleaner console look */
+.cell::-webkit-outer-spin-button,
+.cell::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.cell[type='number'] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}

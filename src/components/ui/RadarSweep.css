@@ -1,0 +1,36 @@
+.radar {
+  position: relative;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.radar__sweep {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    rgba(87, 242, 135, 0.45),
+    rgba(87, 242, 135, 0.05) 40deg,
+    transparent 70deg,
+    transparent 360deg
+  );
+  animation: radar-spin 4s linear infinite;
+  will-change: transform;
+}
+
+.radar__blip {
+  fill: var(--c-phos);
+  filter: drop-shadow(0 0 4px var(--c-phos));
+  animation: blip-pulse 3.2s ease-out infinite;
+}
+
+@keyframes radar-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes blip-pulse {
+  0%, 100% { opacity: 0.15; }
+  10% { opacity: 1; }
+  40% { opacity: 0.4; }
+}

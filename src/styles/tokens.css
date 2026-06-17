@@ -1,0 +1,72 @@
+/* Tactical Phosphor — design tokens for the NOBO SHONGJOG command center */
+:root {
+  /* Base surfaces — near-black olive console */
+  --c-void: #05080a;
+  --c-base: #0a0f0c;
+  --c-panel: #0d1410;
+  --c-panel-2: #111a13;
+  --c-line: #1c2a20;
+  --c-line-bright: #2f4634;
+
+  /* Phosphor + signal palette */
+  --c-phos: #57f287;        /* primary phosphor green */
+  --c-phos-dim: #2c9e57;
+  --c-phos-deep: #0f3d24;
+  --c-amber: #ffb53d;       /* warning / degraded */
+  --c-amber-deep: #4a3206;
+  --c-alert: #ff4d4d;       /* critical / down */
+  --c-alert-deep: #3d0d0d;
+  --c-cyan: #46d6ff;        /* optical fiber link */
+  --c-violet: #b388ff;      /* satcom link */
+  --c-sand: #d8c9a3;
+
+  /* Text */
+  --c-text: #d7f5e2;
+  --c-text-dim: #7e9a89;
+  --c-text-mute: #4f6658;
+
+  /* Axis colours (RR Long Links) */
+  --c-axis-1: #57f287;
+  --c-axis-2: #ffb53d;
+  --c-axis-3: #46d6ff;
+
+  /* Typography */
+  --font-head: 'Saira Condensed', 'Arial Narrow', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', ui-monospace, monospace;
+
+  --text-xs: 0.7rem;
+  --text-sm: 0.82rem;
+  --text-base: 0.95rem;
+  --text-lg: 1.2rem;
+  --text-xl: clamp(1.5rem, 1rem + 2vw, 2.4rem);
+  --text-hero: clamp(2.4rem, 1rem + 5.5vw, 5.5rem);
+
+  /* Spacing */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-8: 3rem;
+
+  /* Radius / borders */
+  --r-sm: 2px;
+  --r-md: 4px;
+  --r-lg: 8px;
+
+  /* Motion */
+  --dur-fast: 140ms;
+  --dur-normal: 300ms;
+  --dur-slow: 600ms;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Effects */
+  --glow-phos: 0 0 0.5em rgba(87, 242, 135, 0.35);
+  --glow-amber: 0 0 0.5em rgba(255, 181, 61, 0.4);
+  --shadow-panel: 0 12px 40px -12px rgba(0, 0, 0, 0.8);
+
+  --topbar-h: 56px;
+  --statusbar-h: 30px;
+  --nav-w: 218px;
+}
